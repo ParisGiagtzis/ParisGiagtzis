@@ -1,5 +1,15 @@
-Hi, I'm Paris.
+# 💫 About Me:
+Hi, I'm Paris. Electronic Engineering student at HMU, based in Chania. Currently learning C through CS50x.
 
-I'm an Electronic Engineering student at [HMU](https://www.hmu.gr) and I'm learning C.
 
-Right now I'm working on university coursework and CS50x.
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_.giagtziss) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/_pGiagtzis_) 
+
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=ParisGiagtzis&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=ParisGiagtzis&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ParisGiagtzis&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
