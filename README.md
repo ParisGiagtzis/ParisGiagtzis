@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Paris. Electronic Engineering student at HMU, based in Chania. Currently learning C and taking CS50x.
+Hi, I'm Paris. Electronic Engineering student at Hellenic Mediterranean University @HMU. Currently learning C and taking CS50x.
 
 
 ## 🌐 Socials:
